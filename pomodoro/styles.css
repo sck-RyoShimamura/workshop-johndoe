@@ -1,0 +1,141 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #303030;
+  background: #6558a8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  background: linear-gradient(145deg, #7373cf, #6558a8);
+}
+
+.timer-card {
+  width: min(100%, 400px);
+  padding: clamp(16px, 6.5vw, 30px);
+  border-radius: 20px;
+  background: #f6f5fb;
+  box-shadow: 0 18px 45px #30245f50;
+}
+
+h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.timer {
+  margin-block: 40px;
+  text-align: center;
+}
+
+#phase {
+  margin: 0 0 22px;
+  color: #535353;
+  font-size: 18px;
+}
+
+.dial {
+  --remaining: 100%;
+  display: grid;
+  place-items: center;
+  width: min(100%, 200px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  border-radius: 50%;
+  background: conic-gradient(#767ce8 var(--remaining), #e8eaee 0);
+}
+
+#time {
+  display: grid;
+  place-items: center;
+  width: 80%;
+  height: 80%;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 38px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+button {
+  min-height: 52px;
+  padding: 0 22px;
+  border: 2px solid #6c70e5;
+  border-radius: 999px;
+  background: #fff;
+  color: #5157c6;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.primary {
+  min-width: 80px;
+  border-color: transparent;
+  background: linear-gradient(135deg, #6468cb, #684797);
+  color: #fff;
+}
+
+button:focus-visible {
+  outline: 3px solid #41378b;
+  outline-offset: 3px;
+}
+
+.progress {
+  padding: 20px;
+  border-radius: 16px;
+  background: #e9e9fa;
+}
+
+.progress h2 {
+  margin: 0 0 16px;
+  font-size: 16px;
+}
+
+.progress dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  text-align: center;
+}
+
+.progress dl div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+}
+
+.progress dt {
+  color: #535353;
+  font-size: 13px;
+}
+
+.progress dd {
+  margin: 0;
+  color: #555bc9;
+  font-size: clamp(1.125rem, 6vw, 1.5rem);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+#storage-warning {
+  margin: 0;
+  font-size: 13px;
+}
+
+#storage-warning:not(:empty) { margin-block-start: 12px; }
